@@ -1,0 +1,16 @@
+{
+  "name": "WAC Artisans",
+  "short_name": "WAC Artisans",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#081226",
+  "theme_color": "#081226",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
